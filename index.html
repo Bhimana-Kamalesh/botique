@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate Your Style | High-End Fashion Boutique</title>
+    <meta name="description" content="Discover premium, elegant, and minimal fashion. Shop our exclusive collection of dresses, kurtis, sarees, tops, and accessories.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="header" class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="#home">Lumina</a>
+            </div>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#shop" class="nav-link">Shop</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-icons">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="ph ph-magnifying-glass"></i></button>
+                <button class="icon-btn cart-btn" aria-label="Cart"><i class="ph ph-shopping-cart"></i><span class="cart-count">0</span></button>
+                <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Menu"><i class="ph ph-list"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav">
+        <a href="#home" class="bottom-nav-item active"><i class="ph ph-house"></i><span>Home</span></a>
+        <a href="#shop" class="bottom-nav-item"><i class="ph ph-storefront"></i><span>Shop</span></a>
+        <a href="#cart" class="bottom-nav-item"><i class="ph ph-shopping-cart"></i><span>Cart</span></a>
+        <a href="#account" class="bottom-nav-item"><i class="ph ph-user"></i><span>Account</span></a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-scroll-reveal">
+            <div class="hero-bg parallax" style="background-image: url('assets/hero.png');"></div>
+            <div class="hero-content fade-in-up">
+                <h1 class="hero-title">Elevate Your Style</h1>
+                <p class="hero-subtitle">Discover our exclusive collection of premium fashion, curated for elegance and sophistication.</p>
+                <div class="hero-cta">
+                    <a href="#shop" class="btn btn-primary">Shop Now</a>
+                    <a href="#categories" class="btn btn-secondary">Explore Collection</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Badges Section -->
+        <section class="trust-badges section-scroll-reveal">
+            <div class="badge-container">
+                <div class="badge-item">
+                    <i class="ph ph-lock-key"></i>
+                    <span>Secure Payment</span>
+                </div>
+                <div class="badge-item">
+                    <i class="ph ph-truck"></i>
+                    <span>Fast Delivery</span>
+                </div>
+                <div class="badge-item">
+                    <i class="ph ph-arrow-counter-clockwise"></i>
+                    <span>Easy Returns</span>
+                </div>
+                <div class="badge-item">
+                    <i class="ph ph-star"></i>
+                    <span>Premium Quality</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories section-padding section-scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Shop by Category</h2>
+                </div>
+                <div class="category-slider">
+                    <!-- Category Cards -->
+                    <div class="category-card" data-category="Dresses">
+                        <img src="assets/category-dresses.png" alt="Dresses" loading="lazy">
+                        <div class="category-name">Dresses</div>
+                    </div>
+                    <div class="category-card" data-category="Kurtis">
+                        <img src="assets/category-kurtis.png" alt="Kurtis" loading="lazy">
+                        <div class="category-name">Kurtis</div>
+                    </div>
+                    <div class="category-card" data-category="Sarees">
+                        <img src="assets/category-sarees.png" alt="Sarees" loading="lazy">
+                        <div class="category-name">Sarees</div>
+                    </div>
+                    <div class="category-card" data-category="Tops">
+                        <img src="assets/category-tops.png" alt="Tops" loading="lazy">
+                        <div class="category-name">Tops</div>
+                    </div>
+                    <div class="category-card" data-category="Accessories">
+                        <img src="assets/category-accessories.png" alt="Accessories" loading="lazy">
+                        <div class="category-name">Accessories</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="shop" class="products section-padding section-scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Collection</h2>
+                </div>
+                
+                <!-- Filter Tabs -->
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="All">All</button>
+                    <button class="filter-btn" data-filter="Dresses">Dresses</button>
+                    <button class="filter-btn" data-filter="Kurtis">Kurtis</button>
+                    <button class="filter-btn" data-filter="Sarees">Sarees</button>
+                    <button class="filter-btn" data-filter="Tops">Tops</button>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will be dynamically injected here by JS -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Newsletter Section -->
+        <section id="about" class="newsletter section-scroll-reveal">
+            <div class="newsletter-content">
+                <h2>Join the List</h2>
+                <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 class="footer-logo">Lumina</h3>
+                <p>Elegance redefined. Premium fashion for the modern aesthetic.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumina Fashion Boutique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="quick-view-modal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal"><i class="ph ph-x"></i></button>
+            <div class="modal-grid">
+                <div class="modal-image-container">
+                    <img src="" id="modal-img" alt="Product Image">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modal-title" class="modal-title">Product Name</h2>
+                    <div class="modal-price" id="modal-price">$0.00</div>
+                    <div class="modal-rating">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i>
+                        <span>(4.5)</span>
+                    </div>
+                    <p class="modal-desc">Elevate your wardrobe with this exquisite piece. Designed with premium materials for a perfect fit and elegant drape.</p>
+                    
+                    <div class="product-options">
+                        <div class="option-group">
+                            <h4>Color</h4>
+                            <div class="color-swatches" id="modal-colors">
+                                <!-- Colors injected here -->
+                            </div>
+                        </div>
+                        <div class="option-group">
+                            <h4>Size</h4>
+                            <div class="size-selector" id="modal-sizes">
+                                <span>XS</span>
+                                <span class="active">S</span>
+                                <span>M</span>
+                                <span>L</span>
+                                <span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary modal-add-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add to Cart Sticky Mobile -->
+    <div class="mobile-sticky-cart hidden" id="mobile-sticky-cart">
+        <div class="sticky-cart-info">
+            <span class="sticky-price">$0.00</span>
+        </div>
+        <button class="btn btn-primary">Add to Cart</button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
